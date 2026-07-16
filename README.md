@@ -15,3 +15,18 @@ Learn and implement:
 ## Progress
 
 - Day 1: Project Setup
+## Day 2
+
+Implemented modular architecture.
+
+Files:
+- main.c
+- traffic_controller.c
+- traffic_controller.h
+
+Learned:
+- Functions
+- Header Files
+- Source Files
+- Modular Programming
+

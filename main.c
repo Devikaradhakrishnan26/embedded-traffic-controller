@@ -1,9 +1,8 @@
-#include <stdio.h>
+#include "traffic_controller.h"
+
 int main()
 {
-    printf("Traffic Light: RED\n");
-    printf("Traffic Light: GREEN\n");
-    printf("Traffic Light: YELLOW\n");
-    return 0;
+    RunTrafficController();
 
+    return 0;
 }
