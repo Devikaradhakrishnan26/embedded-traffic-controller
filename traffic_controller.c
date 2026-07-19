@@ -3,7 +3,7 @@
 
 void RunTrafficController(void)
 {
-    TrafficLightState currentState = RED;
+    static TrafficLightState currentState = RED;
 
     switch(currentState)
     {
@@ -47,4 +47,5 @@ void RunTrafficController(void)
             printf("Next State = YELLOW\n");
             break;
     }
+    printf("\n");
 }

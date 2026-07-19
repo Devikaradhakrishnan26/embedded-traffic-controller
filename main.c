@@ -3,6 +3,11 @@
 int main()
 {
     RunTrafficController();
+    RunTrafficController();
+    RunTrafficController();
+    RunTrafficController();
+    RunTrafficController();
 
     return 0;
 }
+
