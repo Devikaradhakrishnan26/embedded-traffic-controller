@@ -44,3 +44,12 @@ Concepts learned:
 - state machine
 - state transition
 - switch-case
+## Day 5
+
+Added timer module.
+
+Concepts learned:
+- Timers
+- Sleep function
+- Driver abstraction
+- Modular design

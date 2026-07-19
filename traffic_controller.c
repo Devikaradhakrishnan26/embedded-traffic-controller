@@ -1,32 +1,38 @@
 #include <stdio.h>
 #include "traffic_controller.h"
+#include "timer.h"
 
 void RunTrafficController(void)
 {
     static TrafficLightState currentState = RED;
 
-    switch(currentState)
+        switch(currentState)
     {
         case RED:
             printf("Traffic Light: RED\n");
+            DelaySeconds(5); // <-- Pauses for 5 seconds
             currentState = RED_YELLOW;
             break;
 
         case RED_YELLOW:
             printf("Traffic Light: RED + YELLOW\n");
+            DelaySeconds(2); // <-- Pauses for 2 seconds
             currentState = GREEN;
             break;
 
         case GREEN:
             printf("Traffic Light: GREEN\n");
+            DelaySeconds(5); // <-- Pauses for 5 seconds
             currentState = YELLOW;
             break;
 
         case YELLOW:
             printf("Traffic Light: YELLOW\n");
+            DelaySeconds(2); // <-- Pauses for 2 seconds
             currentState = RED;
             break;
     }
+
 
     // This is the new part we just added to make the text clean:
     switch(currentState)
