@@ -1,4 +1,14 @@
 #ifndef TRAFFIC_CONTROLLER_H
 #define TRAFFIC_CONTROLLER_H
-void RunTrafficController();
+
+typedef enum
+{
+    RED,
+    RED_YELLOW,
+    GREEN,
+    YELLOW
+} TrafficLightState;
+
+void RunTrafficController(void);
+
 #endif

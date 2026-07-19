@@ -1,9 +1,50 @@
 #include <stdio.h>
 #include "traffic_controller.h"
 
-void RunTrafficController()
+void RunTrafficController(void)
 {
-    printf("Traffic Light: RED\n");
-    printf("Traffic Light: GREEN\n");
-    printf("Traffic Light: YELLOW\n");
+    TrafficLightState currentState = RED;
+
+    switch(currentState)
+    {
+        case RED:
+            printf("Traffic Light: RED\n");
+            currentState = RED_YELLOW;
+            break;
+
+        case RED_YELLOW:
+            printf("Traffic Light: RED + YELLOW\n");
+            currentState = GREEN;
+            break;
+
+        case GREEN:
+            printf("Traffic Light: GREEN\n");
+            currentState = YELLOW;
+            break;
+
+        case YELLOW:
+            printf("Traffic Light: YELLOW\n");
+            currentState = RED;
+            break;
+    }
+
+    // This is the new part we just added to make the text clean:
+    switch(currentState)
+    {
+        case RED:
+            printf("Next State = RED\n");
+            break;
+
+        case RED_YELLOW:
+            printf("Next State = RED_YELLOW\n");
+            break;
+
+        case GREEN:
+            printf("Next State = GREEN\n");
+            break;
+
+        case YELLOW:
+            printf("Next State = YELLOW\n");
+            break;
+    }
 }

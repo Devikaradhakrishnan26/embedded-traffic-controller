@@ -29,4 +29,18 @@ Learned:
 - Header Files
 - Source Files
 - Modular Programming
+## Day 3
 
+Implemented a basic finite state machine (FSM).
+
+States:
+- RED
+- RED_YELLOW
+- GREEN
+- YELLOW
+
+Concepts learned:
+- enum
+- state machine
+- state transition
+- switch-case
