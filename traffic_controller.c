@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include "traffic_controller.h"
 #include "timer.h"
+#include "pedestrian.h"
 
 void RunTrafficController(void)
 {
@@ -21,10 +22,19 @@ void RunTrafficController(void)
             break;
 
         case GREEN:
-            printf("Traffic Light: GREEN\n");
-            DelaySeconds(5); // <-- Pauses for 5 seconds
-            currentState = YELLOW;
-            break;
+
+    printf("Traffic Light: GREEN\n");
+
+    DelaySeconds(5);
+
+    if(IsPedestrianWaiting())
+    {
+        printf("Pedestrian Request Detected\n");
+    }
+
+    currentState = YELLOW;
+
+    break;
 
         case YELLOW:
             printf("Traffic Light: YELLOW\n");

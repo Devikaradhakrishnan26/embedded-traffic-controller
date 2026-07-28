@@ -53,3 +53,18 @@ Concepts learned:
 - Sleep function
 - Driver abstraction
 - Modular design
+## Day 6
+
+Introduced external sensor simulation for pedestrian crosswalk inputs.
+
+Files:
+- pedestrian.c
+- pedestrian.h
+- traffic_controller.c (modified)
+
+Learned:
+- Function Return Types (`int`)
+- Boolean / Binary logic in C (`1` for True, `0` for False)
+- Conditional branching using `if` statements
+
+
