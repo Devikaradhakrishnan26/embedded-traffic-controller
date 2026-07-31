@@ -2,6 +2,7 @@
 #include "traffic_controller.h"
 #include "timer.h"
 #include "pedestrian.h"
+#include "gpio.h"
 
 void RunTrafficController(void)
 {
@@ -10,31 +11,35 @@ void RunTrafficController(void)
         switch(currentState)
     {
         case RED:
+            RedLedOn();
             printf("Traffic Light: RED\n");
             DelaySeconds(5); // <-- Pauses for 5 seconds
             currentState = RED_YELLOW;
             break;
 
         case RED_YELLOW:
+            RedLedOn();
+            YellowLedOn();
             printf("Traffic Light: RED + YELLOW\n");
             DelaySeconds(2); // <-- Pauses for 2 seconds
             currentState = GREEN;
             break;
 
         case GREEN:
+            GreenLedOn();
 
-    printf("Traffic Light: GREEN\n");
+            printf("Traffic Light: GREEN\n");
 
-    DelaySeconds(5);
+            DelaySeconds(5);
 
-    if(IsPedestrianWaiting())
-    {
-        printf("Pedestrian Request Detected\n");
-    }
+            if(IsPedestrianWaiting())
+            {
+              printf("Pedestrian Request Detected\n");
+            }
 
-    currentState = YELLOW;
+            currentState = YELLOW;
 
-    break;
+            break;
 
         case YELLOW:
             printf("Traffic Light: YELLOW\n");

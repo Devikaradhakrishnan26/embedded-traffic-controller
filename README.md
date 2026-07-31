@@ -66,5 +66,15 @@ Learned:
 - Function Return Types (`int`)
 - Boolean / Binary logic in C (`1` for True, `0` for False)
 - Conditional branching using `if` statements
+### GPIO Driver Module
 
+A GPIO driver abstraction layer was added to simulate
+hardware LED control.
+
+Example:
+
+```c
+RedLedOn();
+GreenLedOn();
+YellowLedOn();
 
